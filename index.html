@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Menna Abdelsamie | Junior Architect &amp; BIM Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Menna Abdelsamie, Junior Architect and BIM Engineer: architectural design, BIM modeling and construction documentation."
+    />
+    <meta name="theme-color" content="#F5F3EF" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--
+    Reusable architectural line-drawing placeholders.
+    Replace any <svg class="placeholder__art"> with a real image, e.g.:
+    <img src="images/your-image.jpg" alt="Describe the image" width="1200" height="900" loading="lazy" decoding="async">
+  -->
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <symbol id="art-elevation" viewBox="0 0 400 300">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+            stroke-linecap="square"
+          >
+            <path d="M0 260H400" />
+            <rect x="60" y="120" width="140" height="140" />
+            <rect x="200" y="60" width="110" height="200" />
+            <rect x="310" y="170" width="60" height="90" />
+            <path d="M60 160H200M60 200H200M60 240H200" />
+            <path d="M224 60V260M248 60V260M272 60V260M296 60V260" />
+            <path d="M200 120H310" stroke-dasharray="3 4" />
+            <path d="M60 100H200M60 94V106M200 94V106" />
+            <path d="M200 40H310M200 34V46M310 34V46" />
+            <path d="M330 260V230M345 260V230" />
+          </g>
+        </symbol>
+        <symbol id="art-plan" viewBox="0 0 400 300">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+            stroke-linecap="square"
+          >
+            <rect x="50" y="40" width="300" height="220" />
+            <rect x="58" y="48" width="284" height="204" stroke-opacity=".5" />
+            <path d="M200 48V150M58 150H150M230 150H342M150 150V252" />
+            <path d="M150 150A30 30 0 0 1 180 180" stroke-opacity=".6" />
+            <path d="M200 100A30 30 0 0 0 230 150" stroke-opacity=".6" />
+            <path d="M260 150V252" stroke-dasharray="3 4" />
+            <path d="M50 280H350M50 274V286M350 274V286" />
+          </g>
+        </symbol>
+        <symbol id="art-section" viewBox="0 0 400 300">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+            stroke-linecap="square"
+          >
+            <path d="M20 270H380" />
+            <path d="M70 270V70H330V270" />
+            <path d="M70 120H330M70 170H330M70 220H330" />
+            <path d="M70 70L200 30L330 70" />
+            <path d="M200 120V270" stroke-dasharray="3 4" />
+            <path
+              d="M110 120V170M150 120V170M250 170V220M290 170V220"
+              stroke-opacity=".6"
+            />
+            <path d="M20 270L50 240H70" stroke-opacity=".5" />
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="top">
+      <div class="container header__inner">
+        <a href="#home" class="logo" aria-label="Menna, back to top"
+          >MENNA<span class="logo__dot">.</span></a
+        >
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+
+        <nav class="nav" id="primary-nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#home">Home</a></li>
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="#experience">Experience</a></li>
+            <li><a class="nav__link" href="#skills">Skills</a></li>
+            <li><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow reveal">
+              Architecture &middot; BIM &middot; Visualization
+            </p>
+            <h1 class="hero__title reveal">Menna<br /><em>Abdelsamie</em></h1>
+            <p class="hero__role reveal">Junior Architect | BIM Engineer</p>
+            <p class="hero__intro reveal">
+              Designing functional and visually appealing spaces through
+              architectural creativity, technical precision, and BIM-driven
+              solutions.
+            </p>
+            <div class="hero__actions reveal">
+              <a href="#projects" class="btn btn--primary">View My Work</a>
+              <a href="#contact" class="btn btn--ghost">Contact Me</a>
+            </div>
+          </div>
+
+          <figure
+            class="hero__visual reveal"
+            aria-label="Architectural image placeholder"
+          >
+            <div class="placeholder placeholder--hero">
+              <svg
+                class="placeholder__art"
+                role="img"
+                aria-label="Line drawing of a building elevation"
+              >
+                <use href="#art-elevation" />
+              </svg>
+              <span class="placeholder__tag">Image placeholder</span>
+            </div>
+            <figcaption class="hero__caption">
+              Replace with a featured render or photograph
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="section" id="about">
+        <div class="container about__grid">
+          <header class="section__head reveal">
+            <span class="section__index">01</span>
+            <h2 class="section__title">About</h2>
+          </header>
+          <div class="about__body reveal">
+            <p class="lead">
+              Architectural Engineer with experience in architectural working
+              drawings, BIM modeling, and 3D visualization across residential,
+              industrial, commercial, and administrative projects.
+            </p>
+            <p>
+              Skilled in Autodesk Revit, AutoCAD, 3ds Max, Lumion, and
+              Photoshop, with a strong interest in creating functional and
+              visually appealing spaces that meet client requirements and
+              industry standards.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EXPERIENCE ================= -->
+      <section class="section section--tint" id="experience">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__index">02</span>
+            <h2 class="section__title">Professional Experience</h2>
+          </header>
+
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <p class="timeline__period">February 2025 &ndash; Present</p>
+              <div class="timeline__content">
+                <h3 class="timeline__company">NAGA Architecture</h3>
+                <p class="timeline__position">Junior BIM Engineer</p>
+                <p>
+                  Working on architectural BIM models, construction
+                  documentation, and multidisciplinary coordination for
+                  residential and mixed-use projects.
+                </p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <p class="timeline__period">January 2024 &ndash; December 2025</p>
+              <div class="timeline__content">
+                <h3 class="timeline__company">Emcan Consultant</h3>
+                <p class="timeline__position">Junior Architect</p>
+                <p>
+                  Participated in architectural design, detailed drawings,
+                  industrial and administrative projects, and 3D visualization.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+      <section class="section" id="skills">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__index">03</span>
+            <h2 class="section__title">Skills</h2>
+          </header>
+
+          <div class="skills__grid">
+            <article class="skill-group reveal">
+              <h3 class="skill-group__title">Architectural Design</h3>
+              <ul class="skill-list">
+                <li>Architectural Drawings</li>
+                <li>Interior Design</li>
+                <li>Exterior Design</li>
+                <li>Building Form Analysis</li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal">
+              <h3 class="skill-group__title">BIM &amp; Technical</h3>
+              <ul class="skill-list">
+                <li>Autodesk Revit</li>
+                <li>Autodesk AutoCAD</li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal">
+              <h3 class="skill-group__title">Visualization</h3>
+              <ul class="skill-list">
+                <li>Autodesk 3ds Max</li>
+                <li>Lumion</li>
+                <li>Adobe Photoshop</li>
+                <li>3D Rendering</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section class="section section--tint" id="projects">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__index">04</span>
+            <h2 class="section__title">Projects</h2>
+          </header>
+          <p class="section__note reveal">
+            The cards below are editable templates. Replace the images and text
+            with your own work.
+          </p>
+
+          <div class="projects__grid">
+            <article class="project-card reveal">
+              <div class="placeholder placeholder--card">
+                <svg
+                  class="placeholder__art"
+                  role="img"
+                  aria-label="Placeholder line drawing of a facade"
+                >
+                  <use href="#art-elevation" />
+                </svg>
+                <span class="placeholder__tag">Placeholder</span>
+              </div>
+              <div class="project-card__body">
+                <p class="project-card__meta">
+                  Category &middot; Location &middot; Year
+                </p>
+                <h3 class="project-card__title">Project Title One</h3>
+                <p class="project-card__text">
+                  Add a short description of the project, your role, and the
+                  tools used.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="placeholder placeholder--card">
+                <svg
+                  class="placeholder__art"
+                  role="img"
+                  aria-label="Placeholder line drawing of a floor plan"
+                >
+                  <use href="#art-plan" />
+                </svg>
+                <span class="placeholder__tag">Placeholder</span>
+              </div>
+              <div class="project-card__body">
+                <p class="project-card__meta">
+                  Category &middot; Location &middot; Year
+                </p>
+                <h3 class="project-card__title">Project Title Two</h3>
+                <p class="project-card__text">
+                  Add a short description of the project, your role, and the
+                  tools used.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="placeholder placeholder--card">
+                <svg
+                  class="placeholder__art"
+                  role="img"
+                  aria-label="Placeholder line drawing of a building section"
+                >
+                  <use href="#art-section" />
+                </svg>
+                <span class="placeholder__tag">Placeholder</span>
+              </div>
+              <div class="project-card__body">
+                <p class="project-card__meta">
+                  Category &middot; Location &middot; Year
+                </p>
+                <h3 class="project-card__title">Project Title Three</h3>
+                <p class="project-card__text">
+                  Add a short description of the project, your role, and the
+                  tools used.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="section" id="contact">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="section__index">05</span>
+            <h2 class="section__title">Contact</h2>
+          </header>
+
+          <div class="contact__grid">
+            <div class="contact__info reveal">
+              <p class="lead">
+                Interested in working together or want to know more? Get in
+                touch.
+              </p>
+              <dl class="contact__list">
+                <div class="contact__row">
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:mennatawfeek2001@gmail.com"
+                      >mennatawfeek2001@gmail.com</a
+                    >
+                  </dd>
+                </div>
+                <div class="contact__row">
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+201008934030">+20 100 893 4030</a></dd>
+                </div>
+                <div class="contact__row">
+                  <dt>Location</dt>
+                  <dd>6th of October City, Egypt</dd>
+                </div>
+                <div class="contact__row">
+                  <dt>LinkedIn</dt>
+                  <dd>
+                    <a
+                      href="http://linkedin.com/in/menna-abdelsmie"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >linkedin.com/in/menna-abdelsmie</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <form class="form reveal" id="contact-form" novalidate>
+              <div class="form__group">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  aria-describedby="name-error"
+                />
+                <p class="form__error" id="name-error" role="alert"></p>
+              </div>
+              <div class="form__group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-error"
+                />
+                <p class="form__error" id="email-error" role="alert"></p>
+              </div>
+              <div class="form__group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  aria-describedby="subject-error"
+                />
+                <p class="form__error" id="subject-error" role="alert"></p>
+              </div>
+              <div class="form__group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  aria-describedby="message-error"
+                ></textarea>
+                <p class="form__error" id="message-error" role="alert"></p>
+              </div>
+              <button type="submit" class="btn btn--primary">
+                Send Message
+              </button>
+              <p
+                class="form__status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <div>
+          <p class="footer__name">Menna Abdelsamie</p>
+          <p class="footer__role">Junior Architect | BIM Engineer</p>
+        </div>
+        <a
+          class="footer__link"
+          href="http://linkedin.com/in/menna-abdelsmie"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LinkedIn</a
+        >
+        <p class="footer__copy">
+          &copy; <span id="year">2026</span> Menna Abdelsamie. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
